@@ -3,21 +3,29 @@
 ## Existing viewer applications
 
 ### adxv
-* Users: MAX IV
+* Facilities: MAX IV
 
 ### albula
-* Users: SLS, MAX IV, PETRA P11, NSLS-II
+* Facilities: SLS, MAX IV, PETRA P11, NSLS-II
 
 ### braggy
 * <https://github.com/marcus-oscarsson/braggy>
 * H5Web
   * <https://github.com/silx-kit/h5web>
   * <https://h5web-docs.panosc.eu/?path=/story/home--page>
+* Facilities: ESRF
 
-### Integrated viewers
-* BluIce: GM/CA, SSRL
-* MXDC: CLS
+### BluIce integrated viewers
+* Facilities: GM/CA, SSRL
+
+### MXDC
+* Facilities: CLS
 
 ### Global Phasing GPX2
 * <https://www.globalphasing.com/autoproc/manual/simcal_predict_gpx2.html>
+
+### Streamvis
+* Stream visualization server
+* <https://github.com/paulscherrerinstitute/streamvis>
+* Facilities: SLS
 
