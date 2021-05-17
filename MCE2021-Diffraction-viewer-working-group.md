@@ -5,6 +5,7 @@
 
 ## albula
 * <https://www.dectris.com/products/albula-software/>
+* [Albula software](https://www.dectris.com/products/albula-software/)
 * Facilities: SLS, MAX IV, PETRA P11, NSLS-II
 
 ## braggy
