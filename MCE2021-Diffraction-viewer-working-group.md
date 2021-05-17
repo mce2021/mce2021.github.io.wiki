@@ -1,30 +1,29 @@
-# MCE2021 Diffraction viewer working group
+# Existing viewer applications
 
-## Existing viewer applications
-
-### adxv
+## adxv
 * Facilities: MAX IV
 
-### albula
+## albula
+* <https://www.dectris.com/products/albula-software/>
 * Facilities: SLS, MAX IV, PETRA P11, NSLS-II
 
-### braggy
+## braggy
 * <https://github.com/marcus-oscarsson/braggy>
 * H5Web
   * <https://github.com/silx-kit/h5web>
   * <https://h5web-docs.panosc.eu/?path=/story/home--page>
 * Facilities: ESRF
 
-### BluIce integrated viewers
+## BluIce integrated viewers
 * Facilities: GM/CA, SSRL
 
-### MXDC
+## MXDC
 * Facilities: CLS
 
-### Global Phasing GPX2
+## Global Phasing GPX2
 * <https://www.globalphasing.com/autoproc/manual/simcal_predict_gpx2.html>
 
-### Streamvis
+## Streamvis
 * Stream visualization server
 * <https://github.com/paulscherrerinstitute/streamvis>
 * Facilities: SLS
