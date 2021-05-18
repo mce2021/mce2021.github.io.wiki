@@ -2,4 +2,5 @@ Welcome to the mce2021.github.io wiki! Here are some links to get started with e
 
 # Resources
 * [[MCE2021 Diffraction viewer working group|MCE2021-Diffraction-viewer-working-group]]
-* 
+* [[MCE2021 Spotfinder / Indexing working group|MCE2021-Spotfinder-Indexing-working-group]]
+* [[MCE2021 RFID / Barcode working group|MCE2021-RFID-barcode-working-group]]
