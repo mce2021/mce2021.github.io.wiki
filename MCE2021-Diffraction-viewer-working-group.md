@@ -24,7 +24,7 @@
 * Facilities: CLS
 
 ## Global Phasing GPX2
-* <https://www.globalphasing.com/autoproc/manual/simcal_predict_gpx2.html>
+* <https://www.globalphasing.com/autoproc/manual/simcal_predict_gpx2.html#gpx2>
 
 ## Streamvis
 * Stream visualization server
