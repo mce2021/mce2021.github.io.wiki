@@ -24,6 +24,10 @@
 ## MXDC
 * Facilities: CLS
 
+## napari image viewer
+* [napari.org]<https://napari.org/community/team.html>
+* ".. a fast, interactive, multi-dimensional image viewer for Python.. designed for browsing, annotating, and analyzing large multi-dimensional images."
+
 ## Global Phasing GPX2
 * <https://www.globalphasing.com/autoproc/manual/simcal_predict_gpx2.html#gpx2>
 
