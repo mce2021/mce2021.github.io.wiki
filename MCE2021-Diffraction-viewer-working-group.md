@@ -24,6 +24,7 @@
 ## dials.image_viewer
 * <https://dials.github.io/>
 * <https://dials.github.io/documentation/programs/dials_image_viewer.html>
+* Facility: Diamond
 
 ## MXDC
 * Facilities: CLS
