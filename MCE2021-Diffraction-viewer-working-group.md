@@ -21,6 +21,10 @@
 ## BluIce integrated viewers
 * Facilities: GM/CA, SSRL
 
+## dials.image_viewer
+* <https://dials.github.io/>
+* <https://dials.github.io/documentation/programs/dials_image_viewer.html>
+
 ## MXDC
 * Facilities: CLS
 
