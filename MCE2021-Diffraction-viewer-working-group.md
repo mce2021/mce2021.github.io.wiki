@@ -41,3 +41,8 @@
 * <https://github.com/paulscherrerinstitute/streamvis>
 * Facilities: SLS
 
+## Difrata
+* Facility: Astex Pharmaceuticals
+* Web wrapper for ADXV. Requests frames to a RESTful API and receives base64 frames. Supports H5 and CBF. 
+* Support requests directly to ISPyB
+
