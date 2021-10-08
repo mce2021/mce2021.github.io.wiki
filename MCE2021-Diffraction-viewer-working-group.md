@@ -4,9 +4,22 @@
 
 # Existing viewer applications
 
+If you are the author of on e of the tools, please add:
+### Interfaces and standards used/wanted
+* 
+
+If you want to give feedback to on of the others' tools, please add this section (your name in brackets?)
+### Other developers likes / comments
+* 
+
 ## adxv
 * [Adxv - A program to display X-Ray diffraction images](https://www.scripps.edu/tainer/arvai/adxv.html)
 * Facilities: MAX IV, EMBL-HH
+### Interfaces and standards used/wanted
+* 
+### Other developers likes / comments
+* 
+
 
 ## albula
 * [Albula software](https://www.dectris.com/products/albula-software/)
