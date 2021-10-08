@@ -1,9 +1,6 @@
 # MCE2021 Diff Viewer working group 2021-09-27
 
-
 ## Agenda
-
-
 
 * Presentations
 * Discussion
@@ -12,10 +9,7 @@
     * Existing proj vs from scratch
 * Work plan
 
-
 ## Presentations
-
-
 
 * adxv, Andrew
 * albula, Max
@@ -27,7 +21,6 @@
 * Napari, Graeme
 * streamvis, Ivan
 * MXDC, Michel
-
 
 ## Discussion
 
@@ -142,20 +135,14 @@ Recording available from [https://bnlbox.sdcc.bnl.gov/index.php/s/DJgymocFYp3JWy
     * Also support complex instruments, e.g. P12M, CS-PAD
     * Transformation onto flat display, when to apply corrections? Back end vs front end
     * Overlay data would get modified
-* 
 
-**Homework**
-
-
+## Homework
 
 1. What interfaces do the developers use, where do they want standardization?
 2. Survey to beamline scientists, what features do they use / need? Set of questions to go in a survey - Features, essential tools to integrate, which software should a viewer connect to ?
 3. What do developers like in others' tools? Where do they see others' tools as a basis for development?
 
-
 ## Work plan
-
-
 
 * Next meeting in ~4 weeks?
 * Please send slides
