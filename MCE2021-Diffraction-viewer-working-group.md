@@ -1,5 +1,6 @@
 # Meeting minutes
 * [[2021-05-05 Diffraction viewer meeting minutes|2021-05-05-Diffraction-viewer-meeting-minutes]]
+* [[2021-09-27 Diffraction viewer meeting minutes|2021-09-27-Diffraction-viewer-meeting-minutes]]
 
 # Existing viewer applications
 
