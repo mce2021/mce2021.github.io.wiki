@@ -4,12 +4,12 @@
 
 # Existing viewer applications
 
-If you are the author of on e of the tools, please add:
-### Interfaces and standards used/wanted
+Authors please add to your tool:
+#### Interfaces and standards used/wanted
 * 
 
-If you want to give feedback to on of the others' tools, please add this section (your name in brackets?)
-### Other developers likes / comments
+If you want to give feedback to one of the others' tools, please add this section (your name in brackets?)
+#### Other developers likes / comments
 * 
 
 ## adxv
