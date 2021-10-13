@@ -38,7 +38,7 @@ If you want to give feedback to one of the others' tools, please add this sectio
 #### Interfaces and standards used/wanted
 * 
 #### Other developers likes / comments
-* 
+* I will definitely use it to interactively introspect HDF5 files in the future.  However, it appears at first glance to be too generic to be usable in the context of a live beamline data acquisition visualization use-case (Michel Fodje). 
 
 ## BluIce integrated viewers
 * Facilities: GM/CA, SSRL
@@ -71,7 +71,7 @@ If you want to give feedback to one of the others' tools, please add this sectio
 #### Interfaces and standards used/wanted
 * 
 #### Other developers likes / comments
-* 
+* Very nice features as an image visualization component/widget for Qt-based GUI applications. Unfortunately, our ecosystem is GTK based therefore it won't be useful for us if used. However, it could serve as an example of how to organize the APIs for the data that is visualized. (Michel Fodje)
 
 ## Global Phasing GPX2
 * <https://www.globalphasing.com/autoproc/manual/simcal_predict_gpx2.html#gpx2>
