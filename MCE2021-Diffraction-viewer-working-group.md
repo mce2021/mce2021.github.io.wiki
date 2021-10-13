@@ -57,9 +57,11 @@ If you want to give feedback to one of the others' tools, please add this sectio
 * 
 
 ## MXDC
-* Facilities: CLS
+* Facilities: CLS, PLS-II (Korea)
 #### Interfaces and standards used/wanted
-* 
+* The key feature we aimed for is having a viewer embedded within the data acquisition software so that users do not have to deal with a plethora of windows in order to visualize experiments live
+* We developed a separate standalone data input library (https://pypi.org/project/mxio/) for reading diffraction image datasets and headers. It currently supports Dectris HDF5, NXmx, cbf, mini-cbf, SMV and Marccd TIFF formats. 
+
 #### Other developers likes / comments
 * 
 
