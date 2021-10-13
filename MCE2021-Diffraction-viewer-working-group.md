@@ -15,15 +15,19 @@ If you want to give feedback to one of the others' tools, please add this sectio
 ## adxv
 * [Adxv - A program to display X-Ray diffraction images](https://www.scripps.edu/tainer/arvai/adxv.html)
 * Facilities: MAX IV, EMBL-HH
-### Interfaces and standards used/wanted
+#### Interfaces and standards used/wanted
 * 
-### Other developers likes / comments
+#### Other developers likes / comments
 * 
 
 
 ## albula
 * [Albula software](https://www.dectris.com/products/albula-software/)
 * Facilities: SLS, MAX IV, PETRA P11, NSLS-II
+#### Interfaces and standards used/wanted
+* 
+#### Other developers likes / comments
+* 
 
 ## braggy
 * <https://github.com/marcus-oscarsson/braggy>
@@ -31,32 +35,64 @@ If you want to give feedback to one of the others' tools, please add this sectio
   * <https://github.com/silx-kit/h5web>
   * <https://h5web-docs.panosc.eu/?path=/story/home--page>
 * Facilities: ESRF
+#### Interfaces and standards used/wanted
+* 
+#### Other developers likes / comments
+* 
 
 ## BluIce integrated viewers
 * Facilities: GM/CA, SSRL
+#### Interfaces and standards used/wanted
+* 
+#### Other developers likes / comments
+* 
 
 ## dials.image_viewer
 * <https://dials.github.io/>
 * <https://dials.github.io/documentation/programs/dials_image_viewer.html>
 * Facility: Diamond
+#### Interfaces and standards used/wanted
+* 
+#### Other developers likes / comments
+* 
 
 ## MXDC
 * Facilities: CLS
+#### Interfaces and standards used/wanted
+* 
+#### Other developers likes / comments
+* 
 
 ## napari image viewer
 * [napari.org]<https://napari.org/community/team.html>
 * ".. a fast, interactive, multi-dimensional image viewer for Python.. designed for browsing, annotating, and analyzing large multi-dimensional images."
+#### Interfaces and standards used/wanted
+* 
+#### Other developers likes / comments
+* 
 
 ## Global Phasing GPX2
 * <https://www.globalphasing.com/autoproc/manual/simcal_predict_gpx2.html#gpx2>
+#### Interfaces and standards used/wanted
+* 
+#### Other developers likes / comments
+* 
 
 ## Streamvis
 * Stream visualization server
 * <https://github.com/paulscherrerinstitute/streamvis>
 * Facilities: SLS
+#### Interfaces and standards used/wanted
+* 
+#### Other developers likes / comments
+* 
 
 ## Difrata
 * Facility: Astex Pharmaceuticals
 * Web wrapper for ADXV. Requests frames to a RESTful API and receives base64 frames. Supports H5 and CBF. 
 * Support requests directly to ISPyB
+#### Interfaces and standards used/wanted
+* 
+#### Other developers likes / comments
+* 
 
