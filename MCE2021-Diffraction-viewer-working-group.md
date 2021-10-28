@@ -2,6 +2,9 @@
 * [[2021-05-05 Diffraction viewer meeting minutes|2021-05-05-Diffraction-viewer-meeting-minutes]]
 * [[2021-09-27 Diffraction viewer meeting minutes|2021-09-27-Diffraction-viewer-meeting-minutes]]
 
+# Features suggestions
+* [[Diffraction viewer feature suggestions|Diffraction viewer feature suggestions]]
+
 # Existing viewer applications
 
 Authors please add to your tool:
