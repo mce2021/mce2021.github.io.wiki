@@ -42,7 +42,20 @@ If you want to give feedback to one of the others' tools, please add this sectio
   * <https://h5web-docs.panosc.eu/?path=/story/home--page>
 * Facilities: ESRF
 #### Interfaces and standards used/wanted
-* 
+What we currently are using and what other also would benefit from is:
+* Standardized structure for image header data: We convert cbf and HDF5 header/meta data to what we call a Braggy header (this header is for the moment quite limited to our application)
+* An abstraction that provides a common way to browse "container formats" like the HDF5. We consider the file system itself as being a "container format". Like this we provide a abstraction that gives us the possibility to browse data from HDF5 files or the filesystem.
+* An abstraction that gives us the data on a common format once a file or HDF5 "entry" have been selected.
+* A functionality that gives us the possibility to listen to changes on the filesystem so that we can provide a follow mode. We need this feature to be compatible with NFS which makes things a bit complicated/limited on the technical side.
+* We are still experimenting with compression but our aim is to transfer data with LZ4 and bit-shuffle today its only LZ77 (gzip). So a module and abstraction providing compression would perhaps be useful.
+This is basically the abstractions that we are using today. We render everything with OpenGL (WebGL) so we try to transfer the data in a format (32 bit Float sent as 4 tuples of unsigned int's) that is as close as possible to format we use for rendering, that is perhaps a simplification that can be made in general.
+
+
+
+
+
+
+
 #### Other developers likes / comments
 * I will definitely use it to interactively introspect HDF5 files in the future.  However, it appears at first glance to be too generic to be usable in the context of a live beamline data acquisition visualization use-case (Michel Fodje). 
 
