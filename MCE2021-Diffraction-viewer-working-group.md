@@ -20,11 +20,14 @@ If you want to give feedback to one of the others' tools, please add this sectio
 
 ## adxv
 * [Adxv - A program to display X-Ray diffraction images](https://www.scripps.edu/tainer/arvai/adxv.html)
-* Facilities: MAX IV, EMBL-HH
+* Facilities: MAX IV, EMBL-HH, DLS, ANSTO (Aussie sync)
 #### Interfaces and standards used/wanted
-* 
+* (DLS) using server/client model to send update to ADXV to follow next image & browse through dataset
+ ** ADXV viewer is the server and we would benefit that the viewer be the client instead (connecting to a single server). To overcome this we modified the ADXV launcher to launch both a python daemon (that inside has a client to the ADXV API) and the ADXV viewer server
 #### Other developers likes / comments
-* 
+* Live follow diffraction
+* Show a thick slice (e.g. 1 degree) oscillation
+* Zoom / See counts (e.g. for beamstop alignment)
 
 
 ## albula
