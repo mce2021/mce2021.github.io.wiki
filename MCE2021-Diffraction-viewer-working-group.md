@@ -1,9 +1,7 @@
 # Meetings
 * [[2021-05-05 Diffraction viewer meeting minutes|2021-05-05-Diffraction-viewer-meeting-minutes]]
 * [[2021-09-27 Diffraction viewer meeting minutes|2021-09-27-Diffraction-viewer-meeting-minutes]]
-* 2021-11
-  * [[2021-11 Diffraction viewer meeting agenda|2021-11-Diffraction-viewer-meeting-agenda]]
-  * [MCE2021 Working groups meeting 2021-11 - plan the date](https://docs.google.com/document/d/1MkQnlxiAE7639ffQjJ8nWO0l9WvuCNqh8wHc_0Vbr6w/edit#)
+* [[2021-11-12 Diffraction viewer meeting minutes|2021-11-12-Diffraction-viewer-meeting-minutes]]
 
 # Features suggestions
 * [[Diffraction viewer feature suggestions|Diffraction viewer feature suggestions]]
