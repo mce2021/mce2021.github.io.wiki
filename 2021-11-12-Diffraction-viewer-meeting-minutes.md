@@ -1,9 +1,10 @@
-# MCE2021 Diffraction Viewer meeting \
+# MCE2021 Diffraction Viewer meeting
 _2021-11, time 11 AM NY time_
 
 ## Links
- 
+* [Date planner](https://docs.google.com/spreadsheets/d/1nIBj68MjZCE77Txp-Fb-ZVppZappbyY0vCDZR0iGu7Y/edit#gid=0)
 * [Google Form: Your Dream Diffraction Viewer](https://docs.google.com/forms/d/1fBKTZPv5fT8fLTtk21nvtM2-nLSF-ga-QtJWzqnNymU/edit) 
+* [Meeting audio](https://drive.google.com/file/d/1xgMh93v0dYIz4AgK1qt44rM_1Evh-fi5/view?usp=sharing)
 
 ## Agenda
 
