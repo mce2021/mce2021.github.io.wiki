@@ -8,13 +8,6 @@
 
 # Existing viewer applications
 
-Authors please add to your tool:
-#### Interfaces and standards used/wanted
-* 
-
-If you want to give feedback to one of the others' tools, please add this section (your name in brackets?)
-#### Other developers likes / comments
-* 
 
 ## adxv
 * [Adxv - A program to display X-Ray diffraction images](https://www.scripps.edu/tainer/arvai/adxv.html)
@@ -27,14 +20,9 @@ If you want to give feedback to one of the others' tools, please add this sectio
 * Show a thick slice (e.g. 1 degree) oscillation
 * Zoom / See counts (e.g. for beamstop alignment)
 
-
 ## albula
 * [Albula software](https://www.dectris.com/products/albula-software/)
 * Facilities: SLS, MAX IV, PETRA P11, NSLS-II
-#### Interfaces and standards used/wanted
-* 
-#### Other developers likes / comments
-* 
 
 ## braggy
 * <https://github.com/marcus-oscarsson/braggy>
@@ -51,30 +39,16 @@ What we currently are using and what other also would benefit from is:
 * We are still experimenting with compression but our aim is to transfer data with LZ4 and bit-shuffle today its only LZ77 (gzip). So a module and abstraction providing compression would perhaps be useful.
 This is basically the abstractions that we are using today. We render everything with OpenGL (WebGL) so we try to transfer the data in a format (32 bit Float sent as 4 tuples of unsigned int's) that is as close as possible to format we use for rendering, that is perhaps a simplification that can be made in general.
 
-
-
-
-
-
-
 #### Other developers likes / comments
 * I will definitely use it to interactively introspect HDF5 files in the future.  However, it appears at first glance to be too generic to be usable in the context of a live beamline data acquisition visualization use-case (Michel Fodje). 
 
 ## BluIce integrated viewers
 * Facilities: GM/CA, SSRL
-#### Interfaces and standards used/wanted
-* 
-#### Other developers likes / comments
-* 
 
 ## dials.image_viewer
 * <https://dials.github.io/>
 * <https://dials.github.io/documentation/programs/dials_image_viewer.html>
 * Facility: Diamond
-#### Interfaces and standards used/wanted
-* 
-#### Other developers likes / comments
-* 
 
 ## MXDC
 * Facilities: CLS, PLS-II (Korea)
@@ -82,39 +56,24 @@ This is basically the abstractions that we are using today. We render everything
 * The key feature we aimed for is having a viewer embedded within the data acquisition software so that users do not have to deal with a plethora of windows in order to visualize experiments live
 * We developed a separate standalone data input library (https://pypi.org/project/mxio/) for reading diffraction image datasets and headers. It currently supports Dectris HDF5, NXmx, cbf, mini-cbf, SMV and Marccd TIFF formats. 
 
-#### Other developers likes / comments
-* 
-
 ## napari image viewer
 * [napari.org]<https://napari.org/community/team.html>
 * ".. a fast, interactive, multi-dimensional image viewer for Python.. designed for browsing, annotating, and analyzing large multi-dimensional images."
-#### Interfaces and standards used/wanted
-* 
+
 #### Other developers likes / comments
 * Very nice features as an image visualization component/widget for Qt-based GUI applications. Unfortunately, our ecosystem is GTK based therefore it won't be useful for us if used. However, it could serve as an example of how to organize the APIs for the data that is visualized. (Michel Fodje)
 
 ## Global Phasing GPX2
 * <https://www.globalphasing.com/autoproc/manual/simcal_predict_gpx2.html#gpx2>
-#### Interfaces and standards used/wanted
-* 
-#### Other developers likes / comments
-* 
 
 ## Streamvis
 * Stream visualization server
 * <https://github.com/paulscherrerinstitute/streamvis>
 * Facilities: SLS
-#### Interfaces and standards used/wanted
-* 
-#### Other developers likes / comments
-* 
 
 ## Difrata
 * Facility: Astex Pharmaceuticals
 * Web wrapper for ADXV. Requests frames to a RESTful API and receives base64 frames. Supports H5 and CBF. 
 * Support requests directly to ISPyB
-#### Interfaces and standards used/wanted
-* 
-#### Other developers likes / comments
-* 
+
 
