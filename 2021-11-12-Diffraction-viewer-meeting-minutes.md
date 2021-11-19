@@ -127,7 +127,7 @@ AB: Agreed, transformation layer should not write pixels to disk.
 
 HB: There needs to be a decision on what the data layout for rendering is.
 
-MHa: BNL new project "tiled" (?): Python server to stream files on disk, access binary streams, expose Bluesky and Databroker but also work on a directory filled with files. GUIs for looking at these. Diffraction is one application. Live mode to poll what are latest files. Abstracts away difference between Databroker and Bluesky and files on disk. Pure python data server that does binary numpy arrays. Backend technology for and ends on the web space and the desktop space. Strong client/server distinction. NSLS-II will use more client/server.
+MHa: BNL new project "Tiled": Python server to stream files on disk, access binary streams, expose Databroker data using a RESTful API but it can also work on a directory filled with files such as TIFFs, HDFs, etc. Developing GUIs for looking at these. Diffraction is one application. Live mode to poll what are latest files is possible. It abstracts away difference between files and acquired data in Databroker. Pure python data server that does binary numpy arrays with APIs for slicing, IO, etc. Backend technology for and ends on the web space and the desktop space. Strong client-server distinction where this is the server piece. NSLS-II will use more client-server.
 
 MFo: Client / server and single application are not mutually exclusive
 
