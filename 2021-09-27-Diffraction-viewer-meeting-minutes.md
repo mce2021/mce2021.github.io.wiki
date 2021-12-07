@@ -13,8 +13,7 @@
 
 * adxv, Andrew
 * albula, Max
-* Braggy, Marcus
-    * [https://bnlbox.sdcc.bnl.gov/index.php/s/NCoacm9xPAEWTDP](https://bnlbox.sdcc.bnl.gov/index.php/s/NCoacm9xPAEWTDP)
+* [Braggy, Marcus](https://brookhavenlab-my.sharepoint.com/:b:/g/personal/mfuchs_bnl_gov/EXeParU4MKFHjf6qbzBMVokBdxM7lb3uKFPSUguvYbbvOA?e=pigg93)
 * Dials, Richard
 * Astex difrata, Gustavo
 * gpx2, Gerard
