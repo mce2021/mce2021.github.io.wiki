@@ -52,6 +52,11 @@ This is basically the abstractions that we are using today. We render everything
 * <https://dials.github.io/documentation/programs/dials_image_viewer.html>
 * Facility: Diamond
 
+## dials napari-viewer
+* <https://github.com/graeme-winter/dials/tree/napari-viewer>
+  * https://raw.githubusercontent.com/graeme-winter/dials/napari-viewer/command_line/napari_viewer.py
+* Facility: Diamond, by Graeme Winter
+
 ## MXDC
 * Facilities: CLS, PLS-II (Korea)
 #### Interfaces and standards used/wanted
