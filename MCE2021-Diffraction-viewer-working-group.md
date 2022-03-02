@@ -12,7 +12,6 @@
 
 # Existing viewer applications
 
-
 ## adxv
 * [Adxv - A program to display X-Ray diffraction images](https://www.scripps.edu/tainer/arvai/adxv.html)
 * Facilities: MAX IV, EMBL-HH, DLS, ANSTO (Aussie sync)
@@ -58,6 +57,10 @@ This is basically the abstractions that we are using today. We render everything
 * <https://github.com/graeme-winter/dials/tree/napari-viewer>
   * https://raw.githubusercontent.com/graeme-winter/dials/napari-viewer/command_line/napari_viewer.py
 * Facility: Diamond, by Graeme Winter
+
+## HDF5 Web GUI
+* Facilities: MAX IV
+* Prepared by Jason Brudvik with a backend in the form of REST server (Python and C++) and a web client (Javascript and jQuery, plotly libraries) for viewing HDF5 data.
 
 ## MXDC
 * Facilities: CLS, PLS-II (Korea)
