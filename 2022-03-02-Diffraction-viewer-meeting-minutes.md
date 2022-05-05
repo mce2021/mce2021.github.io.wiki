@@ -71,14 +71,13 @@ Gerard Bricogne: Can software development speed keep up with the speed with whic
 
 Justyna Wojdyla: What will albula 2.0 deliver? MB: First ver will be like v1.0, focused on efficient code and performance. Next depends on this working group's and the community's input. Extending plugin functionality is likely. JW: Code exchange? MB: Could be an external plugin repository. ND: Will you use the Rust Crates system? MB: Core version from Dectris, clear interface for plugins.
 
+#### Mini summary
 
-### MFu: Mini summary - choice of programming language not an important point. Want well defined interfaces between components. This forum can make a valuable contribution by defining good interfaces.
-
+MFu: choice of programming language not an important point. Want well defined interfaces between components. This forum can make a valuable contribution by defining good interfaces.
 
 ### What can this working group deliver?
 
-
-### MFu: Minimum viable product has been shown by the Diamond group - dxtbx + napari image viewer.
+MFu: Minimum viable product has been shown by the Diamond group - dxtbx + napari image viewer.
 
 Focus now on deciding which interfaces should be developed
 
@@ -99,8 +98,6 @@ There is the gold standard (Bernstein et al. 2020, IUCrJ [https://doi.org/10.110
 The difficult part is reading this data back. For a complicated experiment setup, abstract all this information into a programming language, API, that can then be used by SW developers.
 
 AB Slides:
-
-
 
 * Crystallographic models: Beam, detector model, scan/gonio, crystal model
 * Experimental models: Mix these models into experiments, e.g. multiples scans around same axis, serial experiment, ..
