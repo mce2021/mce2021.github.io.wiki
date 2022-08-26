@@ -64,20 +64,22 @@ Aaron Brewster: dxtbx is a library ([https://dials.github.io/documentation/libra
 AB: dxtbx demo: \
 Example: Jungfrau 4M detector with irregular modules. Image display is complicated.
 
-`In [1]: import dxtbx \
-In [2]: img = dxtbx.load('r35_max.cbf') \
-In [3]: detector = img.get_detector() \
-In [4]: panel = detector[0] \
-In [5]: print(panel) \
-Panel: \
-  name: ARRAY_PANEL_0 \
-  ... \
-  pixel_size:{0.1,0.1} \
-  image_size: {192,176} \
-  ... \
-  origin: {-42.2646,-41.4824,-117.8} \
-  distance: 117.827 \
-  ... \
+<pre>
+`In [1]: import dxtbx
+In [2]: img = dxtbx.load('r35_max.cbf')
+In [3]: detector = img.get_detector()
+In [4]: panel = detector[0]
+In [5]: print(panel)
+Panel:
+  name: ARRAY_PANEL_0
+  ...
+  pixel_size:{0.1,0.1}
+  image_size: {192,176}
+  ...
+  origin: {-42.2646,-41.4824,-117.8}
+  distance: 117.827
+  ...
+</pre>
 `This panel object has all the information to tell you where this image goes. This is the intermediated metadata layer that a downstream application would need to be able to use. If napari or albula had something that said render_image() and took an object that implemented these APIs including something like:
 
 
