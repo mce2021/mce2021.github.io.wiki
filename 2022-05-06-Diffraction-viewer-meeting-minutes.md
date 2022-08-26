@@ -26,7 +26,7 @@ David Mcdonagh, STFC: Visualization - looking at 3D data, recip lattice viewer i
 
 Aaron Brewster: Comment on interactivity: They use viewer to overlay processing results onto data to see e.g. if it lines up. But also use viewer for calibration purposes, e.g. beam center, tilt, diff pattern fit.
 
-MFu: Earlier discussion on use cases. Need to cover the use cases. AB: Have a Wiki page on the use cases. MFu: **Will make a Wiki page for this.**
+MFu: Earlier discussion on use cases. Need to cover the use cases. AB: Have a Wiki page on the use cases. MFu: Update: Made Wiki page - [[Use cases|Use cases]]
 
 Daniele de Sanctis: Braggy deployed for users. Bug fixing and feature additions. Positive user feedback. MFu: How much are you and other active projects able to stay compatible
 
@@ -164,3 +164,5 @@ Use cases
   * Compare frames
 * Show processing results after experiment
 * Calibration of beamline, endstation, and detector components
+
+See Wiki page: [[Use cases|Use cases]]
