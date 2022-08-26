@@ -157,8 +157,10 @@ GB: Created an automated expert data collection workflow for MX. Peter Keller pr
 
 Use cases
 
-* Show a single image fast during experiment
-* Display frames in (as) real time (as possible)
-    * Including overlays?
+* Display frames in (as) real time (as possible) during experiment
+  * Including overlays?
+* Inspect a dataset after acquisition
+  * Browse a series of frames
+  * Compare frames
 * Show processing results after experiment
 * Calibration of beamline, endstation, and detector components
