@@ -2,8 +2,7 @@
 _2022-05-06, time 11 AM NY time_
 
 ### Links
-
-* [Google Form: Your Dream Diffraction Viewer](https://docs.google.com/forms/d/1fBKTZPv5fT8fLTtk21nvtM2-nLSF-ga-QtJWzqnNymU/edit) 
+* [Recording](https://brookhavenlab-my.sharepoint.com/:v:/g/personal/mfuchs_bnl_gov/Een6Pie_I_FMgFjTR3TwccABsUN5TTJt_4N2B1_CkBwlJw?e=EFflo3)
 
 ### Agenda
 
