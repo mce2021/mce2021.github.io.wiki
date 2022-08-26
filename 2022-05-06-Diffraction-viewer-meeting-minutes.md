@@ -83,10 +83,8 @@ Panel:
 This panel object has all the information to tell you where this image goes. This is the intermediated metadata layer that a downstream application would need to be able to use. If napari or albula had something that said render_image() and took an object that implemented these APIs including something like:
 
 
-<pre>
-In [6]: img.get_raw_data()
-<flex array data>
-</pre>
+<pre>In [6]: img.get_raw_data()
+<flex array data></pre>
 
 
 just returning numpy arrays, then you have a handshake.
