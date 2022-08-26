@@ -1,4 +1,4 @@
-## MCE2021 Diffraction Viewer meeting \
+## MCE2021 Diffraction Viewer meeting
 _2022-05-06, time 11 AM NY time_
 
 ### Links
