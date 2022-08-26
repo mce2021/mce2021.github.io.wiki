@@ -84,7 +84,7 @@ This panel object has all the information to tell you where this image goes. Thi
 
 
 <pre>In [6]: img.get_raw_data()
-\<flex array data\></pre>
+{flex array data}</pre>
 
 
 just returning numpy arrays, then you have a handshake.
