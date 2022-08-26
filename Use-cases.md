@@ -6,4 +6,5 @@
   * Browse a series of frames
   * Compare frames
 * Show processing results after experiment
+* Show real-time processing overlays
 * Calibration of beamline, endstation, and detector components
