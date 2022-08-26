@@ -7,6 +7,8 @@
 * 2022-09
   * [Date planner](https://docs.google.com/spreadsheets/d/1vDdNkzut0bGXpkyekQOxcrw0q6ix8pDdyrHWXzRKGjw/edit#gid=52359159)
 
+# Use cases
+* [[Use cases|Use cases]]
 
 # Features suggestions
 * [[Diffraction viewer feature suggestions|Diffraction viewer feature suggestions]]
